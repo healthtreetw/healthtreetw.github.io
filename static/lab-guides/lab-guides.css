@@ -51,6 +51,9 @@ nav a { display: grid; place-items: center; min-width: 2.3rem; min-height: 2.3re
 .diagram { margin: 1rem 0; }
 .diagram img { display: block; max-width: min(100%, 27rem); height: auto; }
 .row-diagram { display: block; width: min(100%, 9rem); height: auto; margin-top: .55rem; }
+.result-checklist ul { list-style: none; margin: .3rem 0 .7rem; padding: 0 0 0 .75rem; }
+.result-checklist li + li { margin-top: .35rem; }
+.checklist-heading { font-weight: 650; }
 .diagram figcaption { margin-top: .4rem; }
 details { margin-top: 1rem; border-top: 1px solid var(--line); padding-top: .55rem; }
 summary { cursor: pointer; color: var(--green); font-weight: 600; }
