@@ -77,4 +77,5 @@ footer p { margin-bottom: .6rem; }
   .lab-table .continuation-row { border-top: 0; }
   .lab-table .column-labels { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .mobile-label { display: block; margin-bottom: .25rem; font-weight: 650; color: var(--green); }
+  .shared-rows { margin-bottom: .45rem; font-size: .9rem; font-weight: 400; }
 }
